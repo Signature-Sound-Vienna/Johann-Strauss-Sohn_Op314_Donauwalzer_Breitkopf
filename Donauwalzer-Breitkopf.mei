@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-model href="https://music-encoding.org/schema/5.1/mei-CMN.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="https://music-encoding.org/schema/5.1/mei-CMN.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
-<mei xml:id="mbdsizc1" meiversion="5.1" xmlns="http://www.music-encoding.org/ns/mei">
+<mei xmlns="http://www.music-encoding.org/ns/mei" xml:id="mbdsizc1" meiversion="5.1">
    <meiHead xml:id="m94sy2v1">
       <fileDesc xml:id="f182vxw2">
          <titleStmt xml:id="tnxqhnm2">
