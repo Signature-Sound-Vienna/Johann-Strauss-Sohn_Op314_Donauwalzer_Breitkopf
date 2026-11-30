@@ -35,7 +35,7 @@
                <name xml:id="name-3zu9op">Verovio</name>
                <p xml:id="p-bk9m9d">Transcoded from MusicXML</p>
             </application>
-            <application xml:id="angivbt2" enddate="2026-11-12T16:10:04" startdate="2023-03-20T10:25:11" version="1.6.0">
+            <application xml:id="angivbt2" enddate="2026-11-30T10:30:13" startdate="2023-03-20T10:25:11" version="1.6.4">
                <name xml:id="nq5wpic1">mei-friend</name>
                <p xml:id="ph2i6wc">First edit by mei-friend 0.8.4, 27 Feb 2023.</p>
             </application>
@@ -3526,7 +3526,7 @@
                               <staffDef xml:id="scjr0mu" n="1">
                                  <keySig xml:id="k1hilwk5" sig="2s" sig.showchange="true"/>
                               </staffDef>
-                              <staffDef xml:id="s1a5pnfg" n="2">
+                              <staffDef xml:id="s1a5pnfg" n="2" trans.diat="7" trans.semi="12">
                                  <keySig xml:id="k1lrf7em" sig="2s" sig.showchange="true"/>
                               </staffDef>
                               <staffDef xml:id="s3ahgtd" n="3">
@@ -28652,6 +28652,7 @@
                            </dir>
                         </measure>
                      </ending>
+                     <pb xml:id="sxenoj6"/>
                   </section>
                   <section xml:id="Walzer-4">
                      <expansion xml:id="Walzer-4-withRep1-withRep2-woDalSegno" plist="#Walzer-4-Eingang #Walzer-4-A #Walzer-4-A-ending1 #Walzer-4-A #Walzer-4-A-ending2 #Walzer-4-B #Walzer-4-B-ending1 #Walzer-4-B #Walzer-4-B-Fine"/>
@@ -28662,7 +28663,7 @@
                               <staffDef xml:id="s15zcrnw" n="1">
                                  <keySig xml:id="k128wnk1" sig="0" sig.showchange="true"/>
                               </staffDef>
-                              <staffDef xml:id="s1247vm4" n="2">
+                              <staffDef xml:id="s1247vm4" n="2" trans.diat="0" trans.semi="0">
                                  <keySig xml:id="k7a14iw" sig="0" sig.showchange="true"/>
                               </staffDef>
                               <staffDef xml:id="s3y970d" n="3">
@@ -28718,7 +28719,6 @@
                               </staffDef>
                            </staffGrp>
                         </scoreDef>
-                        <pb xml:id="sxenoj6"/>
                         <measure xml:id="mqpciui" n="167">
                            <staff xml:id="spzzcgm" n="1">
                               <layer xml:id="lh2t4sy" n="1">
@@ -32707,6 +32707,11 @@
                         </measure>
                      </ending>
                      <section xml:id="Walzer-4-B">
+                        <scoreDef xml:id="shf4t711">
+                           <staffGrp xml:id="sm923n01">
+                              <staffDef xml:id="s95g9la" n="2" trans.diat="7" trans.semi="12"/>
+                           </staffGrp>
+                        </scoreDef>
                         <measure xml:id="mtbglww" left="rptstart" n="191">
                            <staff xml:id="sqlael2" n="1">
                               <layer xml:id="lfhytr3" n="1">
@@ -54008,12 +54013,13 @@
                            <rend xml:id="rapmgcu" fontstyle="normal">arco</rend>
                         </dir>
                      </measure>
+                     <pb xml:id="sjfwit3"/>
                      <scoreDef xml:id="s99h69p">
                         <staffGrp xml:id="s17160k2">
                            <staffDef xml:id="s61taun" n="1">
                               <keySig xml:id="k70ggyg" sig="1f" sig.showchange="true"/>
                            </staffDef>
-                           <staffDef xml:id="s1adni25" n="2">
+                           <staffDef xml:id="s1adni25" n="2" trans.diat="0" trans.semi="0">
                               <keySig xml:id="k1dj954f" sig="1f" sig.showchange="true"/>
                            </staffDef>
                            <staffDef xml:id="s43az2b" n="3">
@@ -54069,7 +54075,6 @@
                            </staffDef>
                         </staffGrp>
                      </scoreDef>
-                     <pb xml:id="sjfwit3"/>
                      <measure xml:id="meziv5w" n="324">
                         <staff xml:id="sydysaa" n="1">
                            <layer xml:id="lm3r2yy" n="1">
