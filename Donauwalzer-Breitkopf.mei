@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="https://music-encoding.org/schema/4.0.1/mei-CMN.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
-<?xml-model href="https://music-encoding.org/schema/4.0.1/mei-CMN.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
-<mei xml:id="mbdsizc1" meiversion="4.0.1" xmlns="http://www.music-encoding.org/ns/mei">
+<?xml-model href="https://music-encoding.org/schema/5.1/mei-CMN.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://music-encoding.org/schema/5.1/mei-CMN.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<mei xml:id="mbdsizc1" meiversion="5.1" xmlns="http://www.music-encoding.org/ns/mei">
    <meiHead xml:id="m94sy2v1">
       <fileDesc xml:id="f182vxw2">
          <titleStmt xml:id="tnxqhnm2">
@@ -47,7 +47,7 @@
          <mdiv xml:id="mo6nbnq">
             <score xml:id="syj45ye">
                <scoreDef xml:id="s8y63bx" ending.rend="top" optimize="false" spacing.staff="12">
-                  <pgHead xml:id="phkhi471">
+                  <pgHead xml:id="phkhi471" func="first">
                      <rend xml:id="rul98vn2" fontsize="300%" fontweight="bold" halign="center" valign="top">An der schönen blauen Donau</rend>
                      <rend xml:id="r92o6rk1" fontsize="200%" halign="center">Walzer</rend>
                      <rend xml:id="r3utxoc" fontsize="150%" halign="right">Johann Strauss (Sohn), Op. 314</rend>
