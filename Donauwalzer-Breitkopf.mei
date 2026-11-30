@@ -3524,61 +3524,61 @@
                            <meterSig xml:id="m5tkww8" count="3" unit="4"/>
                            <staffGrp xml:id="swnxixi">
                               <staffDef xml:id="scjr0mu" n="1">
-                                 <keySig xml:id="k1hilwk5" sig="2s" sig.showchange="true"/>
+                                 <keySig xml:id="k1hilwk5" sig="2s"/>
                               </staffDef>
                               <staffDef xml:id="s1a5pnfg" n="2" trans.diat="7" trans.semi="12">
-                                 <keySig xml:id="k1lrf7em" sig="2s" sig.showchange="true"/>
+                                 <keySig xml:id="k1lrf7em" sig="2s"/>
                               </staffDef>
                               <staffDef xml:id="s3ahgtd" n="3">
-                                 <keySig xml:id="k119r3yq" sig="2s" sig.showchange="true"/>
+                                 <keySig xml:id="k119r3yq" sig="2s"/>
                               </staffDef>
                               <staffDef xml:id="svp6fhc" n="4">
-                                 <keySig xml:id="kxf7avp" sig="2s" sig.showchange="true"/>
+                                 <keySig xml:id="kxf7avp" sig="2s"/>
                               </staffDef>
                               <staffDef xml:id="s1c9d27j" n="5">
-                                 <keySig xml:id="keq3l9x" sig="2s" sig.showchange="true"/>
+                                 <keySig xml:id="keq3l9x" sig="2s"/>
                               </staffDef>
                               <staffDef xml:id="s1t0cgwv" n="6">
-                                 <keySig xml:id="k1rkent5" sig="2s" sig.showchange="true"/>
+                                 <keySig xml:id="k1rkent5" sig="2s"/>
                               </staffDef>
                               <staffDef xml:id="s1s0thhj" n="7">
-                                 <keySig xml:id="kgby8ls" sig="3s" sig.showchange="true"/>
+                                 <keySig xml:id="kgby8ls" sig="3s"/>
                               </staffDef>
                               <staffDef xml:id="sur05f" n="8">
-                                 <keySig xml:id="k1lch472" sig="3s" sig.showchange="true"/>
+                                 <keySig xml:id="k1lch472" sig="3s"/>
                               </staffDef>
                               <staffDef xml:id="s1vl577n" n="9">
-                                 <keySig xml:id="k3aot7h" sig="3s" sig.showchange="true"/>
+                                 <keySig xml:id="k3aot7h" sig="3s"/>
                               </staffDef>
                               <staffDef xml:id="sugw7xx" n="10">
-                                 <keySig xml:id="kt3re76" sig="2s" sig.showchange="true"/>
+                                 <keySig xml:id="kt3re76" sig="2s"/>
                               </staffDef>
                               <staffDef xml:id="s1n0x52o" n="11">
-                                 <keySig xml:id="k10zw377" sig="0" sig.showchange="true"/>
+                                 <keySig xml:id="k10zw377" sig="0"/>
                               </staffDef>
                               <staffDef xml:id="sdz7yim" n="12">
-                                 <keySig xml:id="k1y3x36i" sig="0" sig.showchange="true"/>
+                                 <keySig xml:id="k1y3x36i" sig="0"/>
                               </staffDef>
                               <staffDef xml:id="s1a1swhc" n="13">
-                                 <keySig xml:id="kdgrva2" sig="2s" sig.showchange="true"/>
+                                 <keySig xml:id="kdgrva2" sig="2s"/>
                               </staffDef>
                               <staffDef xml:id="s1bc3zfx" n="14">
-                                 <keySig xml:id="k2otsp" sig="2s" sig.showchange="true"/>
+                                 <keySig xml:id="k2otsp" sig="2s"/>
                               </staffDef>
                               <staffDef xml:id="skw5vkx" n="15">
-                                 <keySig xml:id="k9yb1c4" sig="2s" sig.showchange="true"/>
+                                 <keySig xml:id="k9yb1c4" sig="2s"/>
                               </staffDef>
                               <staffDef xml:id="s11v5g53" n="16">
-                                 <keySig xml:id="kdicmc4" sig="2s" sig.showchange="true"/>
+                                 <keySig xml:id="kdicmc4" sig="2s"/>
                               </staffDef>
                               <staffDef xml:id="s1h8l0ug" n="17">
-                                 <keySig xml:id="kj6wpfi" sig="2s" sig.showchange="true"/>
+                                 <keySig xml:id="kj6wpfi" sig="2s"/>
                               </staffDef>
                               <staffDef xml:id="s1htjhkp" n="18">
-                                 <keySig xml:id="kje0gsu" sig="2s" sig.showchange="true"/>
+                                 <keySig xml:id="kje0gsu" sig="2s"/>
                               </staffDef>
                               <staffDef xml:id="s13ltr6p" n="19">
-                                 <keySig xml:id="kdog8be" sig="2s" sig.showchange="true"/>
+                                 <keySig xml:id="kdog8be" sig="2s"/>
                               </staffDef>
                            </staffGrp>
                         </scoreDef>
@@ -12575,61 +12575,61 @@
                         <scoreDef xml:id="s16cciar">
                            <staffGrp xml:id="s1vl3dol">
                               <staffDef xml:id="slyiwm4" n="1">
-                                 <keySig xml:id="k1l70s0l" sig="3s" sig.showchange="true"/>
+                                 <keySig xml:id="k1l70s0l" sig="3s"/>
                               </staffDef>
                               <staffDef xml:id="sgit89d" n="2">
-                                 <keySig xml:id="kshb1q3" sig="3s" sig.showchange="true"/>
+                                 <keySig xml:id="kshb1q3" sig="3s"/>
                               </staffDef>
                               <staffDef xml:id="sj47xla" n="3">
-                                 <keySig xml:id="kx14p07" sig="3s" sig.showchange="true"/>
+                                 <keySig xml:id="kx14p07" sig="3s"/>
                               </staffDef>
                               <staffDef xml:id="s1138yf1" n="4">
-                                 <keySig xml:id="k9dlub7" sig="3s" sig.showchange="true"/>
+                                 <keySig xml:id="k9dlub7" sig="3s"/>
                               </staffDef>
                               <staffDef xml:id="s1wovk43" n="5">
-                                 <keySig xml:id="k16rl6ip" sig="3s" sig.showchange="true"/>
+                                 <keySig xml:id="k16rl6ip" sig="3s"/>
                               </staffDef>
                               <staffDef xml:id="sqein1y" n="6">
-                                 <keySig xml:id="kl0fwnu" sig="3s" sig.showchange="true"/>
+                                 <keySig xml:id="kl0fwnu" sig="3s"/>
                               </staffDef>
                               <staffDef xml:id="s178ntek" n="7">
-                                 <keySig xml:id="k8v5wp0" sig="4s" sig.showchange="true"/>
+                                 <keySig xml:id="k8v5wp0" sig="4s"/>
                               </staffDef>
                               <staffDef xml:id="s1kkiuv9" n="8">
-                                 <keySig xml:id="k11oqj9r" sig="4s" sig.showchange="true"/>
+                                 <keySig xml:id="k11oqj9r" sig="4s"/>
                               </staffDef>
                               <staffDef xml:id="s1hxwezs" n="9">
-                                 <keySig xml:id="kycvfs5" sig="4s" sig.showchange="true"/>
+                                 <keySig xml:id="kycvfs5" sig="4s"/>
                               </staffDef>
                               <staffDef xml:id="sghgayr" n="10">
-                                 <keySig xml:id="kuggzip" sig="3s" sig.showchange="true"/>
+                                 <keySig xml:id="kuggzip" sig="3s"/>
                               </staffDef>
                               <staffDef xml:id="s1s1xho0" n="11">
-                                 <keySig xml:id="k1c9g8bq" sig="0" sig.showchange="true"/>
+                                 <keySig xml:id="k1c9g8bq" sig="0"/>
                               </staffDef>
                               <staffDef xml:id="si9xwes" n="12">
-                                 <keySig xml:id="khm8klv" sig="0" sig.showchange="true"/>
+                                 <keySig xml:id="khm8klv" sig="0"/>
                               </staffDef>
                               <staffDef xml:id="spj8u7b" n="13">
-                                 <keySig xml:id="kb43z2w" sig="3s" sig.showchange="true"/>
+                                 <keySig xml:id="kb43z2w" sig="3s"/>
                               </staffDef>
                               <staffDef xml:id="scckohi" n="14">
-                                 <keySig xml:id="k1qjj5z" sig="3s" sig.showchange="true"/>
+                                 <keySig xml:id="k1qjj5z" sig="3s"/>
                               </staffDef>
                               <staffDef xml:id="s1v8e0zp" n="15">
-                                 <keySig xml:id="k1cdqk9m" sig="3s" sig.showchange="true"/>
+                                 <keySig xml:id="k1cdqk9m" sig="3s"/>
                               </staffDef>
                               <staffDef xml:id="s10hlwzp" n="16">
-                                 <keySig xml:id="k16jegrq" sig="3s" sig.showchange="true"/>
+                                 <keySig xml:id="k16jegrq" sig="3s"/>
                               </staffDef>
                               <staffDef xml:id="si9nq9w" n="17">
-                                 <keySig xml:id="kugm9pc" sig="3s" sig.showchange="true"/>
+                                 <keySig xml:id="kugm9pc" sig="3s"/>
                               </staffDef>
                               <staffDef xml:id="sjx30ze" n="18">
-                                 <keySig xml:id="kv6xcwf" sig="3s" sig.showchange="true"/>
+                                 <keySig xml:id="kv6xcwf" sig="3s"/>
                               </staffDef>
                               <staffDef xml:id="sms011a" n="19">
-                                 <keySig xml:id="k14vg9cb" sig="3s" sig.showchange="true"/>
+                                 <keySig xml:id="k14vg9cb" sig="3s"/>
                               </staffDef>
                            </staffGrp>
                         </scoreDef>
@@ -15905,61 +15905,61 @@
                         <scoreDef xml:id="s6mr6v1">
                            <staffGrp xml:id="sl0ft8e">
                               <staffDef xml:id="snil9cn" n="1">
-                                 <keySig xml:id="k8e0a7g" sig="2s" sig.showchange="true"/>
+                                 <keySig xml:id="k8e0a7g" sig="2s"/>
                               </staffDef>
                               <staffDef xml:id="slzy00n" n="2">
-                                 <keySig xml:id="k1uw26hd" sig="2s" sig.showchange="true"/>
+                                 <keySig xml:id="k1uw26hd" sig="2s"/>
                               </staffDef>
                               <staffDef xml:id="sf973s" n="3">
-                                 <keySig xml:id="k1j2jlj" sig="2s" sig.showchange="true"/>
+                                 <keySig xml:id="k1j2jlj" sig="2s"/>
                               </staffDef>
                               <staffDef xml:id="s1kmdafd" n="4">
-                                 <keySig xml:id="k1qxursl" sig="2s" sig.showchange="true"/>
+                                 <keySig xml:id="k1qxursl" sig="2s"/>
                               </staffDef>
                               <staffDef xml:id="swzjjq9" n="5">
-                                 <keySig xml:id="k5orwhi" sig="2s" sig.showchange="true"/>
+                                 <keySig xml:id="k5orwhi" sig="2s"/>
                               </staffDef>
                               <staffDef xml:id="s13mxvxh" n="6">
-                                 <keySig xml:id="k1esb8uq" sig="2s" sig.showchange="true"/>
+                                 <keySig xml:id="k1esb8uq" sig="2s"/>
                               </staffDef>
                               <staffDef xml:id="s1sbde4y" n="7">
-                                 <keySig xml:id="k1k51ity" sig="3s" sig.showchange="true"/>
+                                 <keySig xml:id="k1k51ity" sig="3s"/>
                               </staffDef>
                               <staffDef xml:id="s1fivjb2" n="8">
-                                 <keySig xml:id="k1305br0" sig="3s" sig.showchange="true"/>
+                                 <keySig xml:id="k1305br0" sig="3s"/>
                               </staffDef>
                               <staffDef xml:id="s1q0wrkj" n="9">
-                                 <keySig xml:id="k1n1vip7" sig="3s" sig.showchange="true"/>
+                                 <keySig xml:id="k1n1vip7" sig="3s"/>
                               </staffDef>
                               <staffDef xml:id="sumbwzn" n="10">
-                                 <keySig xml:id="k1cvpofz" sig="2s" sig.showchange="true"/>
+                                 <keySig xml:id="k1cvpofz" sig="2s"/>
                               </staffDef>
                               <staffDef xml:id="s1faucyg" n="11">
-                                 <keySig xml:id="k17s25ta" sig="0" sig.showchange="true"/>
+                                 <keySig xml:id="k17s25ta" sig="0"/>
                               </staffDef>
                               <staffDef xml:id="s1o79ica" n="12">
-                                 <keySig xml:id="kjcafiy" sig="0" sig.showchange="true"/>
+                                 <keySig xml:id="kjcafiy" sig="0"/>
                               </staffDef>
                               <staffDef xml:id="s19ebihz" n="13">
-                                 <keySig xml:id="kkks5fy" sig="2s" sig.showchange="true"/>
+                                 <keySig xml:id="kkks5fy" sig="2s"/>
                               </staffDef>
                               <staffDef xml:id="s1l62pwi" n="14">
-                                 <keySig xml:id="k4kbuid" sig="2s" sig.showchange="true"/>
+                                 <keySig xml:id="k4kbuid" sig="2s"/>
                               </staffDef>
                               <staffDef xml:id="s1x1bwll" n="15">
-                                 <keySig xml:id="khoev8o" sig="2s" sig.showchange="true"/>
+                                 <keySig xml:id="khoev8o" sig="2s"/>
                               </staffDef>
                               <staffDef xml:id="sz37y9a" n="16">
-                                 <keySig xml:id="k1mb0cmo" sig="2s" sig.showchange="true"/>
+                                 <keySig xml:id="k1mb0cmo" sig="2s"/>
                               </staffDef>
                               <staffDef xml:id="s17ay9px" n="17">
-                                 <keySig xml:id="k19kzh4x" sig="2s" sig.showchange="true"/>
+                                 <keySig xml:id="k19kzh4x" sig="2s"/>
                               </staffDef>
                               <staffDef xml:id="sb3wvc1" n="18">
-                                 <keySig xml:id="k1pgdsti" sig="2s" sig.showchange="true"/>
+                                 <keySig xml:id="k1pgdsti" sig="2s"/>
                               </staffDef>
                               <staffDef xml:id="s5vxpun" n="19">
-                                 <keySig xml:id="kydtlzo" sig="2s" sig.showchange="true"/>
+                                 <keySig xml:id="kydtlzo" sig="2s"/>
                               </staffDef>
                            </staffGrp>
                         </scoreDef>
@@ -19349,61 +19349,61 @@
                         <scoreDef xml:id="s191rr6v">
                            <staffGrp xml:id="sxwu6fg">
                               <staffDef xml:id="snn5558" n="1">
-                                 <keySig xml:id="k1hxe7e5" sig="2f" sig.showchange="true"/>
+                                 <keySig xml:id="k1hxe7e5" sig="2f"/>
                               </staffDef>
                               <staffDef xml:id="s1lyhjar" n="2">
-                                 <keySig xml:id="k1d6sdlj" sig="2f" sig.showchange="true"/>
+                                 <keySig xml:id="k1d6sdlj" sig="2f"/>
                               </staffDef>
                               <staffDef xml:id="s11pr45f" n="3">
-                                 <keySig xml:id="kq3vxj6" sig="2f" sig.showchange="true"/>
+                                 <keySig xml:id="kq3vxj6" sig="2f"/>
                               </staffDef>
                               <staffDef xml:id="s10961iq" n="4">
-                                 <keySig xml:id="k83sap9" sig="2f" sig.showchange="true"/>
+                                 <keySig xml:id="k83sap9" sig="2f"/>
                               </staffDef>
                               <staffDef xml:id="sra58e7" n="5">
-                                 <keySig xml:id="kxo4nd0" sig="2f" sig.showchange="true"/>
+                                 <keySig xml:id="kxo4nd0" sig="2f"/>
                               </staffDef>
                               <staffDef xml:id="s1prxai4" n="6">
-                                 <keySig xml:id="kr0pvyb" sig="2f" sig.showchange="true"/>
+                                 <keySig xml:id="kr0pvyb" sig="2f"/>
                               </staffDef>
                               <staffDef xml:id="s14w0e9x" n="7">
-                                 <keySig xml:id="k14k9e27" sig="3f" sig.showchange="true"/>
+                                 <keySig xml:id="k14k9e27" sig="3f"/>
                               </staffDef>
                               <staffDef xml:id="sushkk8" n="8">
-                                 <keySig xml:id="kyytbh9" sig="3f" sig.showchange="true"/>
+                                 <keySig xml:id="kyytbh9" sig="3f"/>
                               </staffDef>
                               <staffDef xml:id="s14setq7" n="9">
-                                 <keySig xml:id="k9b3vj4" sig="3f" sig.showchange="true"/>
+                                 <keySig xml:id="k9b3vj4" sig="3f"/>
                               </staffDef>
                               <staffDef xml:id="sl98z5b" n="10">
-                                 <keySig xml:id="kf8u2i9" sig="2f" sig.showchange="true"/>
+                                 <keySig xml:id="kf8u2i9" sig="2f"/>
                               </staffDef>
                               <staffDef xml:id="sbh76az" n="11">
-                                 <keySig xml:id="k1nv0a7i" sig="0" sig.showchange="true"/>
+                                 <keySig xml:id="k1nv0a7i" sig="0"/>
                               </staffDef>
                               <staffDef xml:id="sjhg9ih" n="12">
-                                 <keySig xml:id="k1z0isg7" sig="0" sig.showchange="true"/>
+                                 <keySig xml:id="k1z0isg7" sig="0"/>
                               </staffDef>
                               <staffDef xml:id="s1pz5moj" n="13">
-                                 <keySig xml:id="kz893zv" sig="2f" sig.showchange="true"/>
+                                 <keySig xml:id="kz893zv" sig="2f"/>
                               </staffDef>
                               <staffDef xml:id="s1r8gccx" n="14">
-                                 <keySig xml:id="k1mz74la" sig="2f" sig.showchange="true"/>
+                                 <keySig xml:id="k1mz74la" sig="2f"/>
                               </staffDef>
                               <staffDef xml:id="sqzh9e1" n="15">
-                                 <keySig xml:id="k1i1iub9" sig="2f" sig.showchange="true"/>
+                                 <keySig xml:id="k1i1iub9" sig="2f"/>
                               </staffDef>
                               <staffDef xml:id="szwcm7h" n="16">
-                                 <keySig xml:id="kh6mygr" sig="2f" sig.showchange="true"/>
+                                 <keySig xml:id="kh6mygr" sig="2f"/>
                               </staffDef>
                               <staffDef xml:id="s1ikkcnc" n="17">
-                                 <keySig xml:id="kt74zey" sig="2f" sig.showchange="true"/>
+                                 <keySig xml:id="kt74zey" sig="2f"/>
                               </staffDef>
                               <staffDef xml:id="s16oo7zn" n="18">
-                                 <keySig xml:id="kz9unnh" sig="2f" sig.showchange="true"/>
+                                 <keySig xml:id="kz9unnh" sig="2f"/>
                               </staffDef>
                               <staffDef xml:id="s21f3t7" n="19">
-                                 <keySig xml:id="kcjmik5" sig="2f" sig.showchange="true"/>
+                                 <keySig xml:id="kcjmik5" sig="2f"/>
                               </staffDef>
                            </staffGrp>
                         </scoreDef>
@@ -21948,61 +21948,61 @@
                         <scoreDef xml:id="s6z8yyy">
                            <staffGrp xml:id="s1t6okjj">
                               <staffDef xml:id="snc4gsl" n="1">
-                                 <keySig xml:id="kylyk7q" sig="1s" sig.showchange="true"/>
+                                 <keySig xml:id="kylyk7q" sig="1s"/>
                               </staffDef>
                               <staffDef xml:id="swxxe91" n="2">
-                                 <keySig xml:id="k129tjfw" sig="1s" sig.showchange="true"/>
+                                 <keySig xml:id="k129tjfw" sig="1s"/>
                               </staffDef>
                               <staffDef xml:id="s1kpbxdy" n="3">
-                                 <keySig xml:id="k1tv9qnt" sig="1s" sig.showchange="true"/>
+                                 <keySig xml:id="k1tv9qnt" sig="1s"/>
                               </staffDef>
                               <staffDef xml:id="s1gcxqeh" n="4">
-                                 <keySig xml:id="k1fhluut" sig="1s" sig.showchange="true"/>
+                                 <keySig xml:id="k1fhluut" sig="1s"/>
                               </staffDef>
                               <staffDef xml:id="s1t6739a" n="5">
-                                 <keySig xml:id="kp13x6o" sig="1s" sig.showchange="true"/>
+                                 <keySig xml:id="kp13x6o" sig="1s"/>
                               </staffDef>
                               <staffDef xml:id="s12yr3jb" n="6">
-                                 <keySig xml:id="k1igkk5i" sig="1s" sig.showchange="true"/>
+                                 <keySig xml:id="k1igkk5i" sig="1s"/>
                               </staffDef>
                               <staffDef xml:id="sqc70ew" n="7">
-                                 <keySig xml:id="k11exyb3" sig="2s" sig.showchange="true"/>
+                                 <keySig xml:id="k11exyb3" sig="2s"/>
                               </staffDef>
                               <staffDef xml:id="s18ul3el" n="8">
-                                 <keySig xml:id="k1o5s3x8" sig="2s" sig.showchange="true"/>
+                                 <keySig xml:id="k1o5s3x8" sig="2s"/>
                               </staffDef>
                               <staffDef xml:id="s1o9tysu" n="9">
-                                 <keySig xml:id="ksx1khv" sig="2s" sig.showchange="true"/>
+                                 <keySig xml:id="ksx1khv" sig="2s"/>
                               </staffDef>
                               <staffDef xml:id="s67ftt8" n="10">
-                                 <keySig xml:id="kesbnik" sig="1s" sig.showchange="true"/>
+                                 <keySig xml:id="kesbnik" sig="1s"/>
                               </staffDef>
                               <staffDef xml:id="s1j482ry" n="11">
-                                 <keySig xml:id="k1jczp1w" sig="0" sig.showchange="true"/>
+                                 <keySig xml:id="k1jczp1w" sig="0"/>
                               </staffDef>
                               <staffDef xml:id="s1jkphww" n="12">
-                                 <keySig xml:id="krk3511" sig="0" sig.showchange="true"/>
+                                 <keySig xml:id="krk3511" sig="0"/>
                               </staffDef>
                               <staffDef xml:id="swjr81c" n="13">
-                                 <keySig xml:id="k1d59yoa" sig="1s" sig.showchange="true"/>
+                                 <keySig xml:id="k1d59yoa" sig="1s"/>
                               </staffDef>
                               <staffDef xml:id="s1omsxpw" n="14">
-                                 <keySig xml:id="k1avsl6v" sig="1s" sig.showchange="true"/>
+                                 <keySig xml:id="k1avsl6v" sig="1s"/>
                               </staffDef>
                               <staffDef xml:id="smsupge" n="15">
-                                 <keySig xml:id="k1pgfjll" sig="1s" sig.showchange="true"/>
+                                 <keySig xml:id="k1pgfjll" sig="1s"/>
                               </staffDef>
                               <staffDef xml:id="s1sx9jj5" n="16">
-                                 <keySig xml:id="k1tfgurl" sig="1s" sig.showchange="true"/>
+                                 <keySig xml:id="k1tfgurl" sig="1s"/>
                               </staffDef>
                               <staffDef xml:id="sbe2dtn" n="17">
-                                 <keySig xml:id="kcllxyx" sig="1s" sig.showchange="true"/>
+                                 <keySig xml:id="kcllxyx" sig="1s"/>
                               </staffDef>
                               <staffDef xml:id="s4af9wf" n="18">
-                                 <keySig xml:id="kf18m44" sig="1s" sig.showchange="true"/>
+                                 <keySig xml:id="kf18m44" sig="1s"/>
                               </staffDef>
                               <staffDef xml:id="socifof" n="19">
-                                 <keySig xml:id="k128txfw" sig="1s" sig.showchange="true"/>
+                                 <keySig xml:id="k128txfw" sig="1s"/>
                               </staffDef>
                            </staffGrp>
                         </scoreDef>
@@ -28661,61 +28661,61 @@
                         <scoreDef xml:id="s6qeepj">
                            <staffGrp xml:id="sx52e7c">
                               <staffDef xml:id="s15zcrnw" n="1">
-                                 <keySig xml:id="k128wnk1" sig="0" sig.showchange="true"/>
+                                 <keySig xml:id="k128wnk1" sig="0"/>
                               </staffDef>
                               <staffDef xml:id="s1247vm4" n="2" trans.diat="0" trans.semi="0">
-                                 <keySig xml:id="k7a14iw" sig="0" sig.showchange="true"/>
+                                 <keySig xml:id="k7a14iw" sig="0"/>
                               </staffDef>
                               <staffDef xml:id="s3y970d" n="3">
-                                 <keySig xml:id="kg7cmky" sig="0" sig.showchange="true"/>
+                                 <keySig xml:id="kg7cmky" sig="0"/>
                               </staffDef>
                               <staffDef xml:id="s1fadssk" n="4">
-                                 <keySig xml:id="k1m0fczq" sig="0" sig.showchange="true"/>
+                                 <keySig xml:id="k1m0fczq" sig="0"/>
                               </staffDef>
                               <staffDef xml:id="socaqcx" n="5">
-                                 <keySig xml:id="kgpbeg6" sig="0" sig.showchange="true"/>
+                                 <keySig xml:id="kgpbeg6" sig="0"/>
                               </staffDef>
                               <staffDef xml:id="s1dihexz" n="6">
-                                 <keySig xml:id="k14kdiy7" sig="0" sig.showchange="true"/>
+                                 <keySig xml:id="k14kdiy7" sig="0"/>
                               </staffDef>
                               <staffDef xml:id="s1684f69" n="7">
-                                 <keySig xml:id="k11ve72b" sig="1s" sig.showchange="true"/>
+                                 <keySig xml:id="k11ve72b" sig="1s"/>
                               </staffDef>
                               <staffDef xml:id="sn8tzcv" n="8">
-                                 <keySig xml:id="k1y3msz3" sig="1s" sig.showchange="true"/>
+                                 <keySig xml:id="k1y3msz3" sig="1s"/>
                               </staffDef>
                               <staffDef xml:id="sfq240b" n="9">
-                                 <keySig xml:id="kokpdsb" sig="1s" sig.showchange="true"/>
+                                 <keySig xml:id="kokpdsb" sig="1s"/>
                               </staffDef>
                               <staffDef xml:id="s1cx0669" n="10">
-                                 <keySig xml:id="k1kaugcf" sig="0" sig.showchange="true"/>
+                                 <keySig xml:id="k1kaugcf" sig="0"/>
                               </staffDef>
                               <staffDef xml:id="segb8r6" n="11">
-                                 <keySig xml:id="kvje7wk" sig="0" sig.showchange="true"/>
+                                 <keySig xml:id="kvje7wk" sig="0"/>
                               </staffDef>
                               <staffDef xml:id="s1wxbvsx" n="12">
-                                 <keySig xml:id="kzn47ye" sig="0" sig.showchange="true"/>
+                                 <keySig xml:id="kzn47ye" sig="0"/>
                               </staffDef>
                               <staffDef xml:id="s1f1ph2x" n="13">
-                                 <keySig xml:id="k1fchw45" sig="0" sig.showchange="true"/>
+                                 <keySig xml:id="k1fchw45" sig="0"/>
                               </staffDef>
                               <staffDef xml:id="sjwsiy2" n="14">
-                                 <keySig xml:id="krkpi3t" sig="0" sig.showchange="true"/>
+                                 <keySig xml:id="krkpi3t" sig="0"/>
                               </staffDef>
                               <staffDef xml:id="s1mlc15d" n="15">
-                                 <keySig xml:id="k1wjjvkg" sig="0" sig.showchange="true"/>
+                                 <keySig xml:id="k1wjjvkg" sig="0"/>
                               </staffDef>
                               <staffDef xml:id="s1xier6x" n="16">
-                                 <keySig xml:id="k1npneil" sig="0" sig.showchange="true"/>
+                                 <keySig xml:id="k1npneil" sig="0"/>
                               </staffDef>
                               <staffDef xml:id="sgvjkw4" n="17">
-                                 <keySig xml:id="k1iltf1a" sig="0" sig.showchange="true"/>
+                                 <keySig xml:id="k1iltf1a" sig="0"/>
                               </staffDef>
                               <staffDef xml:id="s18i000p" n="18">
-                                 <keySig xml:id="k1hjm9j4" sig="0" sig.showchange="true"/>
+                                 <keySig xml:id="k1hjm9j4" sig="0"/>
                               </staffDef>
                               <staffDef xml:id="sew4tbv" n="19">
-                                 <keySig xml:id="k1ht7zv3" sig="0" sig.showchange="true"/>
+                                 <keySig xml:id="k1ht7zv3" sig="0"/>
                               </staffDef>
                            </staffGrp>
                         </scoreDef>
@@ -29329,61 +29329,61 @@
                         <scoreDef xml:id="s1jvg6zl">
                            <staffGrp xml:id="s5jvsxq">
                               <staffDef xml:id="sw1y4oj" n="1">
-                                 <keySig xml:id="ke08x7m" sig="1f" sig.showchange="true"/>
+                                 <keySig xml:id="ke08x7m" sig="1f"/>
                               </staffDef>
                               <staffDef xml:id="ssy35tb" n="2">
-                                 <keySig xml:id="kpaef3x" sig="1f" sig.showchange="true"/>
+                                 <keySig xml:id="kpaef3x" sig="1f"/>
                               </staffDef>
                               <staffDef xml:id="skdp18i" n="3">
-                                 <keySig xml:id="kex7du3" sig="1f" sig.showchange="true"/>
+                                 <keySig xml:id="kex7du3" sig="1f"/>
                               </staffDef>
                               <staffDef xml:id="s1tnlwa6" n="4">
-                                 <keySig xml:id="k1qhhnz6" sig="1f" sig.showchange="true"/>
+                                 <keySig xml:id="k1qhhnz6" sig="1f"/>
                               </staffDef>
                               <staffDef xml:id="s180wyni" n="5">
-                                 <keySig xml:id="kg48ykb" sig="1f" sig.showchange="true"/>
+                                 <keySig xml:id="kg48ykb" sig="1f"/>
                               </staffDef>
                               <staffDef xml:id="sgjb5y4" n="6">
-                                 <keySig xml:id="kj49oa5" sig="1f" sig.showchange="true"/>
+                                 <keySig xml:id="kj49oa5" sig="1f"/>
                               </staffDef>
                               <staffDef xml:id="s14l5cx1" n="7">
-                                 <keySig xml:id="k1yy1bmr" sig="0" sig.showchange="true"/>
+                                 <keySig xml:id="k1yy1bmr" sig="0"/>
                               </staffDef>
                               <staffDef xml:id="s1692t5g" n="8">
-                                 <keySig xml:id="k1xyi274" sig="0" sig.showchange="true"/>
+                                 <keySig xml:id="k1xyi274" sig="0"/>
                               </staffDef>
                               <staffDef xml:id="s55bv1m" n="9">
-                                 <keySig xml:id="k1wf825g" sig="0" sig.showchange="true"/>
+                                 <keySig xml:id="k1wf825g" sig="0"/>
                               </staffDef>
                               <staffDef xml:id="s1txo1oz" n="10">
-                                 <keySig xml:id="k58vdti" sig="1f" sig.showchange="true"/>
+                                 <keySig xml:id="k58vdti" sig="1f"/>
                               </staffDef>
                               <staffDef xml:id="s16at18o" n="11">
-                                 <keySig xml:id="kkid2bz" sig="0" sig.showchange="true"/>
+                                 <keySig xml:id="kkid2bz" sig="0"/>
                               </staffDef>
                               <staffDef xml:id="sf4a3nb" n="12">
-                                 <keySig xml:id="k3ovs2z" sig="0" sig.showchange="true"/>
+                                 <keySig xml:id="k3ovs2z" sig="0"/>
                               </staffDef>
                               <staffDef xml:id="s1s87d35" n="13">
-                                 <keySig xml:id="k15i727h" sig="1f" sig.showchange="true"/>
+                                 <keySig xml:id="k15i727h" sig="1f"/>
                               </staffDef>
                               <staffDef xml:id="sal1da8" n="14">
-                                 <keySig xml:id="kmkvsep" sig="1f" sig.showchange="true"/>
+                                 <keySig xml:id="kmkvsep" sig="1f"/>
                               </staffDef>
                               <staffDef xml:id="s2hom8a" n="15">
-                                 <keySig xml:id="k1r6gj0a" sig="1f" sig.showchange="true"/>
+                                 <keySig xml:id="k1r6gj0a" sig="1f"/>
                               </staffDef>
                               <staffDef xml:id="s18wdrmk" n="16">
-                                 <keySig xml:id="k1oqifun" sig="1f" sig.showchange="true"/>
+                                 <keySig xml:id="k1oqifun" sig="1f"/>
                               </staffDef>
                               <staffDef xml:id="s1tmwbwj" n="17">
-                                 <keySig xml:id="k1klv1zn" sig="1f" sig.showchange="true"/>
+                                 <keySig xml:id="k1klv1zn" sig="1f"/>
                               </staffDef>
                               <staffDef xml:id="s1fk0851" n="18">
-                                 <keySig xml:id="k1qx72na" sig="1f" sig.showchange="true"/>
+                                 <keySig xml:id="k1qx72na" sig="1f"/>
                               </staffDef>
                               <staffDef xml:id="sdf4whh" n="19">
-                                 <keySig xml:id="k1ylo2b8" sig="1f" sig.showchange="true"/>
+                                 <keySig xml:id="k1ylo2b8" sig="1f"/>
                               </staffDef>
                            </staffGrp>
                         </scoreDef>
@@ -35713,61 +35713,61 @@
                         <scoreDef xml:id="saofkk8">
                            <staffGrp xml:id="s15dl0rz">
                               <staffDef xml:id="s13r38db" n="1">
-                                 <keySig xml:id="k8dhxf4" sig="3s" sig.showchange="true"/>
+                                 <keySig xml:id="k8dhxf4" sig="3s"/>
                               </staffDef>
                               <staffDef xml:id="sza5zwo" n="2">
-                                 <keySig xml:id="k9fliro" sig="3s" sig.showchange="true"/>
+                                 <keySig xml:id="k9fliro" sig="3s"/>
                               </staffDef>
                               <staffDef xml:id="s1wt38z5" n="3">
-                                 <keySig xml:id="klxq7xm" sig="3s" sig.showchange="true"/>
+                                 <keySig xml:id="klxq7xm" sig="3s"/>
                               </staffDef>
                               <staffDef xml:id="syjhnt6" n="4">
-                                 <keySig xml:id="k1lcdwzy" sig="3s" sig.showchange="true"/>
+                                 <keySig xml:id="k1lcdwzy" sig="3s"/>
                               </staffDef>
                               <staffDef xml:id="s1992ljq" n="5">
-                                 <keySig xml:id="k1vc4zw" sig="3s" sig.showchange="true"/>
+                                 <keySig xml:id="k1vc4zw" sig="3s"/>
                               </staffDef>
                               <staffDef xml:id="swvpf6x" n="6">
-                                 <keySig xml:id="k12s5lpy" sig="3s" sig.showchange="true"/>
+                                 <keySig xml:id="k12s5lpy" sig="3s"/>
                               </staffDef>
                               <staffDef xml:id="slsyo84" n="7">
-                                 <keySig xml:id="k9wg7v8" sig="4s" sig.showchange="true"/>
+                                 <keySig xml:id="k9wg7v8" sig="4s"/>
                               </staffDef>
                               <staffDef xml:id="scxkjq7" n="8">
-                                 <keySig xml:id="k130rxqa" sig="4s" sig.showchange="true"/>
+                                 <keySig xml:id="k130rxqa" sig="4s"/>
                               </staffDef>
                               <staffDef xml:id="s1n5gm3i" n="9">
-                                 <keySig xml:id="k13ha8da" sig="4s" sig.showchange="true"/>
+                                 <keySig xml:id="k13ha8da" sig="4s"/>
                               </staffDef>
                               <staffDef xml:id="sp8zmn5" n="10">
-                                 <keySig xml:id="kqwkbwy" sig="3s" sig.showchange="true"/>
+                                 <keySig xml:id="kqwkbwy" sig="3s"/>
                               </staffDef>
                               <staffDef xml:id="s1v1rnvq" n="11">
-                                 <keySig xml:id="k19gai54" sig="0" sig.showchange="true"/>
+                                 <keySig xml:id="k19gai54" sig="0"/>
                               </staffDef>
                               <staffDef xml:id="s1jxot1j" n="12">
-                                 <keySig xml:id="k1k5wat4" sig="0" sig.showchange="true"/>
+                                 <keySig xml:id="k1k5wat4" sig="0"/>
                               </staffDef>
                               <staffDef xml:id="s167xwoi" n="13">
-                                 <keySig xml:id="kosf5dd" sig="3s" sig.showchange="true"/>
+                                 <keySig xml:id="kosf5dd" sig="3s"/>
                               </staffDef>
                               <staffDef xml:id="s1od530r" n="14">
-                                 <keySig xml:id="k1m3ilj8" sig="3s" sig.showchange="true"/>
+                                 <keySig xml:id="k1m3ilj8" sig="3s"/>
                               </staffDef>
                               <staffDef xml:id="sw50gqi" n="15">
-                                 <keySig xml:id="kaxq8vh" sig="3s" sig.showchange="true"/>
+                                 <keySig xml:id="kaxq8vh" sig="3s"/>
                               </staffDef>
                               <staffDef xml:id="sklf2ny" n="16">
-                                 <keySig xml:id="kvi6hhx" sig="3s" sig.showchange="true"/>
+                                 <keySig xml:id="kvi6hhx" sig="3s"/>
                               </staffDef>
                               <staffDef xml:id="s1mfxu7e" n="17">
-                                 <keySig xml:id="k18bqem4" sig="3s" sig.showchange="true"/>
+                                 <keySig xml:id="k18bqem4" sig="3s"/>
                               </staffDef>
                               <staffDef xml:id="snvvzqr" n="18">
-                                 <keySig xml:id="k16uxh8b" sig="3s" sig.showchange="true"/>
+                                 <keySig xml:id="k16uxh8b" sig="3s"/>
                               </staffDef>
                               <staffDef xml:id="s1dmxlpp" n="19">
-                                 <keySig xml:id="k13bdnjp" sig="3s" sig.showchange="true"/>
+                                 <keySig xml:id="k13bdnjp" sig="3s"/>
                               </staffDef>
                            </staffGrp>
                         </scoreDef>
@@ -46015,61 +46015,61 @@
                      <scoreDef xml:id="smv77ut">
                         <staffGrp xml:id="s1af9kwv">
                            <staffDef xml:id="s4esp8w" n="1">
-                              <keySig xml:id="k192u58a" sig="2s" sig.showchange="true"/>
+                              <keySig xml:id="k192u58a" sig="2s"/>
                            </staffDef>
                            <staffDef xml:id="s123kyj9" n="2">
-                              <keySig xml:id="ksv1euc" sig="2s" sig.showchange="true"/>
+                              <keySig xml:id="ksv1euc" sig="2s"/>
                            </staffDef>
                            <staffDef xml:id="s7pntzc" n="3">
-                              <keySig xml:id="k17mo8gw" sig="2s" sig.showchange="true"/>
+                              <keySig xml:id="k17mo8gw" sig="2s"/>
                            </staffDef>
                            <staffDef xml:id="s1xibu2h" n="4">
-                              <keySig xml:id="k1kk2yn6" sig="2s" sig.showchange="true"/>
+                              <keySig xml:id="k1kk2yn6" sig="2s"/>
                            </staffDef>
                            <staffDef xml:id="s1imqtlq" n="5">
-                              <keySig xml:id="k13y4b1r" sig="2s" sig.showchange="true"/>
+                              <keySig xml:id="k13y4b1r" sig="2s"/>
                            </staffDef>
                            <staffDef xml:id="s1imxlhe" n="6">
-                              <keySig xml:id="k153kyrp" sig="2s" sig.showchange="true"/>
+                              <keySig xml:id="k153kyrp" sig="2s"/>
                            </staffDef>
                            <staffDef xml:id="svyhhcz" n="7">
-                              <keySig xml:id="kkw8897" sig="3s" sig.showchange="true"/>
+                              <keySig xml:id="kkw8897" sig="3s"/>
                            </staffDef>
                            <staffDef xml:id="s18yxem0" n="8">
-                              <keySig xml:id="k10bsvdh" sig="3s" sig.showchange="true"/>
+                              <keySig xml:id="k10bsvdh" sig="3s"/>
                            </staffDef>
                            <staffDef xml:id="sotdxnd" n="9">
-                              <keySig xml:id="kiolpi9" sig="3s" sig.showchange="true"/>
+                              <keySig xml:id="kiolpi9" sig="3s"/>
                            </staffDef>
                            <staffDef xml:id="sou038w" n="10">
-                              <keySig xml:id="k7vormk" sig="2s" sig.showchange="true"/>
+                              <keySig xml:id="k7vormk" sig="2s"/>
                            </staffDef>
                            <staffDef xml:id="sv9o5qm" n="11">
-                              <keySig xml:id="kpk9355" sig="0" sig.showchange="true"/>
+                              <keySig xml:id="kpk9355" sig="0"/>
                            </staffDef>
                            <staffDef xml:id="s19tj7jk" n="12">
-                              <keySig xml:id="k13abnta" sig="0" sig.showchange="true"/>
+                              <keySig xml:id="k13abnta" sig="0"/>
                            </staffDef>
                            <staffDef xml:id="s1mayatm" n="13">
-                              <keySig xml:id="kgq2pfp" sig="2s" sig.showchange="true"/>
+                              <keySig xml:id="kgq2pfp" sig="2s"/>
                            </staffDef>
                            <staffDef xml:id="s10x3ssh" n="14">
-                              <keySig xml:id="kvd2d0p" sig="2s" sig.showchange="true"/>
+                              <keySig xml:id="kvd2d0p" sig="2s"/>
                            </staffDef>
                            <staffDef xml:id="sbh8whc" n="15">
-                              <keySig xml:id="ktg1dlq" sig="2s" sig.showchange="true"/>
+                              <keySig xml:id="ktg1dlq" sig="2s"/>
                            </staffDef>
                            <staffDef xml:id="s11prsoy" n="16">
-                              <keySig xml:id="ka6sqvs" sig="2s" sig.showchange="true"/>
+                              <keySig xml:id="ka6sqvs" sig="2s"/>
                            </staffDef>
                            <staffDef xml:id="sltme0n" n="17">
-                              <keySig xml:id="kydeliv" sig="2s" sig.showchange="true"/>
+                              <keySig xml:id="kydeliv" sig="2s"/>
                            </staffDef>
                            <staffDef xml:id="s1ia0kix" n="18">
-                              <keySig xml:id="k1af0tm8" sig="2s" sig.showchange="true"/>
+                              <keySig xml:id="k1af0tm8" sig="2s"/>
                            </staffDef>
                            <staffDef xml:id="sfvybu4" n="19">
-                              <keySig xml:id="k5q0r7z" sig="2s" sig.showchange="true"/>
+                              <keySig xml:id="k5q0r7z" sig="2s"/>
                            </staffDef>
                         </staffGrp>
                      </scoreDef>
@@ -54017,61 +54017,61 @@
                      <scoreDef xml:id="s99h69p">
                         <staffGrp xml:id="s17160k2">
                            <staffDef xml:id="s61taun" n="1">
-                              <keySig xml:id="k70ggyg" sig="1f" sig.showchange="true"/>
+                              <keySig xml:id="k70ggyg" sig="1f"/>
                            </staffDef>
                            <staffDef xml:id="s1adni25" n="2" trans.diat="0" trans.semi="0">
-                              <keySig xml:id="k1dj954f" sig="1f" sig.showchange="true"/>
+                              <keySig xml:id="k1dj954f" sig="1f"/>
                            </staffDef>
                            <staffDef xml:id="s43az2b" n="3">
-                              <keySig xml:id="kcmapew" sig="1f" sig.showchange="true"/>
+                              <keySig xml:id="kcmapew" sig="1f"/>
                            </staffDef>
                            <staffDef xml:id="ssw6s92" n="4">
-                              <keySig xml:id="kf1xbiw" sig="1f" sig.showchange="true"/>
+                              <keySig xml:id="kf1xbiw" sig="1f"/>
                            </staffDef>
                            <staffDef xml:id="sa2sst4" n="5">
-                              <keySig xml:id="kfgq8t0" sig="1f" sig.showchange="true"/>
+                              <keySig xml:id="kfgq8t0" sig="1f"/>
                            </staffDef>
                            <staffDef xml:id="s18ghvkn" n="6">
-                              <keySig xml:id="klnxij7" sig="1f" sig.showchange="true"/>
+                              <keySig xml:id="klnxij7" sig="1f"/>
                            </staffDef>
                            <staffDef xml:id="s9ywbez" n="7">
-                              <keySig xml:id="kpzid7m" sig="0" sig.showchange="true"/>
+                              <keySig xml:id="kpzid7m" sig="0"/>
                            </staffDef>
                            <staffDef xml:id="s15qzh72" n="8">
-                              <keySig xml:id="klm1q4j" sig="0" sig.showchange="true"/>
+                              <keySig xml:id="klm1q4j" sig="0"/>
                            </staffDef>
                            <staffDef xml:id="s4jo250" n="9">
-                              <keySig xml:id="kfbn64k" sig="0" sig.showchange="true"/>
+                              <keySig xml:id="kfbn64k" sig="0"/>
                            </staffDef>
                            <staffDef xml:id="sak74cq" n="10">
-                              <keySig xml:id="kwfokew" sig="1f" sig.showchange="true"/>
+                              <keySig xml:id="kwfokew" sig="1f"/>
                            </staffDef>
                            <staffDef xml:id="s5pgqim" n="11">
-                              <keySig xml:id="k1100soo" sig="0" sig.showchange="true"/>
+                              <keySig xml:id="k1100soo" sig="0"/>
                            </staffDef>
                            <staffDef xml:id="s1gqcc5m" n="12">
-                              <keySig xml:id="k6hali8" sig="0" sig.showchange="true"/>
+                              <keySig xml:id="k6hali8" sig="0"/>
                            </staffDef>
                            <staffDef xml:id="s11y08g5" n="13">
-                              <keySig xml:id="kap4is3" sig="1f" sig.showchange="true"/>
+                              <keySig xml:id="kap4is3" sig="1f"/>
                            </staffDef>
                            <staffDef xml:id="s12hico3" n="14">
-                              <keySig xml:id="k1cbffne" sig="1f" sig.showchange="true"/>
+                              <keySig xml:id="k1cbffne" sig="1f"/>
                            </staffDef>
                            <staffDef xml:id="sev3k3m" n="15">
-                              <keySig xml:id="k1bl2hex" sig="1f" sig.showchange="true"/>
+                              <keySig xml:id="k1bl2hex" sig="1f"/>
                            </staffDef>
                            <staffDef xml:id="s10k46cy" n="16">
-                              <keySig xml:id="k11uzog9" sig="1f" sig.showchange="true"/>
+                              <keySig xml:id="k11uzog9" sig="1f"/>
                            </staffDef>
                            <staffDef xml:id="s18xypq2" n="17">
-                              <keySig xml:id="k7i3k4z" sig="1f" sig.showchange="true"/>
+                              <keySig xml:id="k7i3k4z" sig="1f"/>
                            </staffDef>
                            <staffDef xml:id="sb8e5z8" n="18">
-                              <keySig xml:id="k1vrraim" sig="1f" sig.showchange="true"/>
+                              <keySig xml:id="k1vrraim" sig="1f"/>
                            </staffDef>
                            <staffDef xml:id="ssn1xik" n="19">
-                              <keySig xml:id="k1nqr855" sig="1f" sig.showchange="true"/>
+                              <keySig xml:id="k1nqr855" sig="1f"/>
                            </staffDef>
                         </staffGrp>
                      </scoreDef>
@@ -57999,61 +57999,61 @@
                      <scoreDef xml:id="s86afg0">
                         <staffGrp xml:id="s7prfsx">
                            <staffDef xml:id="s1d78r1h" n="1">
-                              <keySig xml:id="k1aj395y" sig="2s" sig.showchange="true"/>
+                              <keySig xml:id="k1aj395y" sig="2s"/>
                            </staffDef>
                            <staffDef xml:id="slqlhif" n="2">
-                              <keySig xml:id="k1amce2l" sig="2s" sig.showchange="true"/>
+                              <keySig xml:id="k1amce2l" sig="2s"/>
                            </staffDef>
                            <staffDef xml:id="smx2475" n="3">
-                              <keySig xml:id="k9ycr9n" sig="2s" sig.showchange="true"/>
+                              <keySig xml:id="k9ycr9n" sig="2s"/>
                            </staffDef>
                            <staffDef xml:id="stc62ok" n="4">
-                              <keySig xml:id="k6wd4id" sig="2s" sig.showchange="true"/>
+                              <keySig xml:id="k6wd4id" sig="2s"/>
                            </staffDef>
                            <staffDef xml:id="s1ojj2ll" n="5">
-                              <keySig xml:id="k1shjcic" sig="2s" sig.showchange="true"/>
+                              <keySig xml:id="k1shjcic" sig="2s"/>
                            </staffDef>
                            <staffDef xml:id="scabp16" n="6">
-                              <keySig xml:id="k5i8hxu" sig="2s" sig.showchange="true"/>
+                              <keySig xml:id="k5i8hxu" sig="2s"/>
                            </staffDef>
                            <staffDef xml:id="s3cyqzp" n="7">
-                              <keySig xml:id="k1s6lqbp" sig="3s" sig.showchange="true"/>
+                              <keySig xml:id="k1s6lqbp" sig="3s"/>
                            </staffDef>
                            <staffDef xml:id="s19a6c0" n="8">
-                              <keySig xml:id="k1e3rv2e" sig="3s" sig.showchange="true"/>
+                              <keySig xml:id="k1e3rv2e" sig="3s"/>
                            </staffDef>
                            <staffDef xml:id="s1kc3ovq" n="9">
-                              <keySig xml:id="k1pa758p" sig="3s" sig.showchange="true"/>
+                              <keySig xml:id="k1pa758p" sig="3s"/>
                            </staffDef>
                            <staffDef xml:id="s11meh57" n="10">
-                              <keySig xml:id="kuuz612" sig="2s" sig.showchange="true"/>
+                              <keySig xml:id="kuuz612" sig="2s"/>
                            </staffDef>
                            <staffDef xml:id="s1qv20ix" n="11">
-                              <keySig xml:id="kbt7w3d" sig="0" sig.showchange="true"/>
+                              <keySig xml:id="kbt7w3d" sig="0"/>
                            </staffDef>
                            <staffDef xml:id="sh2m71q" n="12">
-                              <keySig xml:id="krkr73e" sig="0" sig.showchange="true"/>
+                              <keySig xml:id="krkr73e" sig="0"/>
                            </staffDef>
                            <staffDef xml:id="singzhu" n="13">
-                              <keySig xml:id="kol05gv" sig="2s" sig.showchange="true"/>
+                              <keySig xml:id="kol05gv" sig="2s"/>
                            </staffDef>
                            <staffDef xml:id="s1043z2l" n="14">
-                              <keySig xml:id="kewta8y" sig="2s" sig.showchange="true"/>
+                              <keySig xml:id="kewta8y" sig="2s"/>
                            </staffDef>
                            <staffDef xml:id="s1w3qnt4" n="15">
-                              <keySig xml:id="k6owqyf" sig="2s" sig.showchange="true"/>
+                              <keySig xml:id="k6owqyf" sig="2s"/>
                            </staffDef>
                            <staffDef xml:id="shllf4v" n="16">
-                              <keySig xml:id="k1ujwok6" sig="2s" sig.showchange="true"/>
+                              <keySig xml:id="k1ujwok6" sig="2s"/>
                            </staffDef>
                            <staffDef xml:id="s1o5jzct" n="17">
-                              <keySig xml:id="k16xhfcl" sig="2s" sig.showchange="true"/>
+                              <keySig xml:id="k16xhfcl" sig="2s"/>
                            </staffDef>
                            <staffDef xml:id="s11w7zpy" n="18">
-                              <keySig xml:id="ky7z5e0" sig="2s" sig.showchange="true"/>
+                              <keySig xml:id="ky7z5e0" sig="2s"/>
                            </staffDef>
                            <staffDef xml:id="spmzr7t" n="19">
-                              <keySig xml:id="k14klrny" sig="2s" sig.showchange="true"/>
+                              <keySig xml:id="k14klrny" sig="2s"/>
                            </staffDef>
                         </staffGrp>
                      </scoreDef>
